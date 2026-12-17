@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Razel & Jane Save the Date//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:save-the-date-razel-jane-2027@wedding-invite
+DTSTAMP:20261217T050000Z
+DTSTART:20270505T070000Z
+DTEND:20270505T140000Z
+SUMMARY:Save the Date: Razel & Jane's Wedding
+DESCRIPTION:Formal wedding invitation with full venue & attire details to follow.
+LOCATION:Cebu City
+END:VEVENT
+END:VCALENDAR
